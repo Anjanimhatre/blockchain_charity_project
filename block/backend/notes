@@ -1,0 +1,147 @@
+docker compose up --build
+to create frontend : docker run -it --rm -v ${PWD}:/app -w /app node:20 npx create-react-app frontend
+
+docker compose build
+
+✅ Hardhat
+✅ React UI (beautiful donation page)
+✅ MetaMask integration
+✅ Sepolia testnet deployment
+✅ Docker setup with one command run
+
+1️⃣ Check Containers
+
+Run:  docker ps -a
+2️⃣ Start Hardhat Container
+
+Run:  docker compose up -d hardhat
+
+-d means run in background.
+docker compose up -d
+
+Remove Old Images (Important)
+Run: docker rmi block-hardhat
+
+npm init -y
+npm install --save-dev hardhat
+npx hardhat
+npm install --save-dev @nomicfoundation/hardhat-toolbox@hh2
+
+npx hardhat compile
+
+npx hardhat node
+npx hardhat run scripts/deploy.js --network localhost
+
+npm install ethers
+npm install --save-dev @nomicfoundation/hardhat-ethers
+
+
+http://localhost:3000/
+
+npm install --save-dev @nomicfoundation/hardhat-ethers
+npm install ethers
+npx hardhat run scripts/deploy.js --network localhost 
+
+ npx hardhat clean
+
+ * one terminal cd smart-contract
+ npx hardhat node
+ * two terminal
+ npx hardhat run scripts/deploy.js --network localhost
+
+
+ npm install --save-dev hardhat@2.22.3 @nomiclabs/hardhat-ethers ethers@5.7.2
+
+
+ docker compose up --build
+
+ docker compose exec hardhat npm install --save-dev ts-node typescript
+
+ docker compose run hardhat sh
+
+ docker exec -it block-frontend-1 npm install web3
+
+ give contract addresss add in app.js  docker exec -it block-hardhat-1 npx hardhat run scripts/deploy.js --network localhost
+
+ docker logs block-hardhat-1
+
+ checking version of ether   docker exec -it block-hardhat-1 npm list ethers
+
+
+ * compilation and geting abi and address   npx hardhat compile
+>> npx hardhat run scripts/deploy.js --network localhost
+
+
+If you want to impress more:
+
+Show status badge (Active / Success / Failed / Refunded)
+Show progress % bar
+Replace alert with toast notification
+
+Just say “make UI professional” 
+
+
+
+docker exec -it block-hardhat-1 npx hardhat run scripts/deploy.js --network localhost
+
+
+
+🟡 Optional: Prevent double state confusion
+
+Add in refund():
+
+require(!c.completed, "Campaign already successful");
+
+
+
+
+for campaign proper image video management 
+{/* Images */}
+{c.imageUrl?.length > 0 && (
+  <div className="media-section">
+    <h4>Images</h4>
+    <div className="media-grid">
+      {c.imageUrl.map((url, i) => (
+        <img
+          key={i}
+          src={url}
+          alt=""
+          style={{ cursor: "pointer" }}
+          onClick={() => setSelectedMedia({ type: "image", url })}
+        />
+      ))}
+    </div>
+  </div>
+)}
+
+{/* Videos */}
+{c.videoUrl?.length > 0 && (
+  <div className="media-section">
+    <h4>Videos</h4>
+    <div className="media-grid">
+      {c.videoUrl.map((url, i) => (
+        <video
+          key={i}
+          src={url}
+          controls
+          style={{ cursor: "pointer" }}
+          onClick={() => setSelectedMedia({ type: "video", url })}
+        />
+      ))}
+    </div>
+  </div>
+)}
+
+{/* FULLSCREEN MODAL */}
+{selectedMedia && (
+  <div className="modal" onClick={() => setSelectedMedia(null)}>
+    <div className="modal-content" onClick={(e) => e.stopPropagation()}>
+      <button className="close-btn" onClick={() => setSelectedMedia(null)}>✖</button>
+      {selectedMedia.type === "image" ? (
+        <img src={selectedMedia.url} alt="full" />
+      ) : (
+        <video src={selectedMedia.url} controls autoPlay />
+      )}
+    </div>
+  </div>
+)}

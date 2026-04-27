@@ -1,0 +1,153 @@
+/* campaigns */
+ .campaign-container {
+  padding: 30px;
+  background: #0f172a;
+  min-height: 100vh;
+  color: white;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.campaign-card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.campaign-card:hover {
+  transform: translateY(-5px);
+}
+
+.desc {
+  color: #cbd5f5;
+  font-size: 14px;
+}
+
+.time {
+  margin: 10px 0;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+/* Progress */
+.progress-bar {
+  height: 8px;
+  background: #334155;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #3b82f6);
+  border-radius: 10px;
+}
+
+.percent {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Button */
+.donate-btn {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(90deg, #3b82f6, #06b6d4);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.donate-btn:hover {
+  opacity: 0.9;
+}
+
+/* Donation text */
+.donated {
+  margin-top: 10px;
+  color: #22c55e;
+}
+
+/* Media */
+.media-section {
+  margin-top: 15px;
+}
+
+.media-grid {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.media-grid img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.media-grid video {
+  width: 140px;
+  border-radius: 8px;
+}
+/* 🔳 Fullscreen background */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+}
+
+/* 📦 Content container */
+.modal-content {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+/* 🖼 Full image/video */
+.modal-content img,
+.modal-content video {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 90vh;
+  border-radius: 10px;
+}
+
+/* ❌ remove hover zoom */
+.media-grid img:hover,
+.media-grid video:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+

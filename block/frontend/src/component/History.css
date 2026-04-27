@@ -1,0 +1,128 @@
+/* history */ 
+
+ .history-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #f8f9fa; /* light text for dark background */
+}
+
+.history-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #38bdf8; /* bright accent for titles */
+}
+
+.no-history {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #94a3b8; /* muted gray for empty state */
+}
+
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.campaign-card {
+  background: linear-gradient(135deg, #0f172a, #1e293b); /* same gradient as MyCampaign */
+  border: 1px solid #334155; /* subtle border for cards */
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  color: #f8f9fa; /* text color for dark background */
+}
+
+.campaign-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+.campaign-title {
+  font-size: 1.3rem;
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+
+.campaign-desc {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  color: #cbd5e1;
+}
+
+.campaign-info p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #334155;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 6px;
+  background-color: #38bdf8; /* blue progress */
+  transition: width 0.5s ease;
+}
+
+.progress-fill.complete {
+  background-color: #22c55e; /* green for 100% funded */
+}
+
+.progress-text {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  margin-bottom: 8px;
+}
+
+.status {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #facc15; /* yellow accent for status */
+}
+
+.media-title {
+  margin: 6px 0 4px 0;
+  font-size: 1rem;
+  color: #38bdf8;
+}
+
+.media-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.media-item {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.media-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+video.media-item {
+  width: 200px;
+  height: 120px;
+  object-fit: cover;
+}
+
+
+
+/* donated */
